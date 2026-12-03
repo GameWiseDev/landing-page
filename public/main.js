@@ -2,7 +2,7 @@
 
 // Dirección de la app. Cuando la app tenga su dominio propio, se cambia acá
 // (y en los href de src/template.html, que quedan como respaldo si el JS no carga).
-const APP_URL = 'https://gamewise-frontend.vercel.app';
+const APP_URL = 'https://gamewise.com.ar';
 
 document.querySelectorAll('[data-app]').forEach((link) => {
   const url = new URL(link.getAttribute('href'));
