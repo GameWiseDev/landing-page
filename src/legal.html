@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}} · GAMEWISE</title>
+  <meta name="description" content="{{description}}">
+  <meta name="theme-color" content="#0F1219">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="canonical" href="{{page_url}}">
+{{robots}}
+  <link rel="preload" href="/assets/fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="topbar is-scrolled">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="/es/" aria-label="GAMEWISE, inicio">
+        <img src="/assets/gamewise-emblem.webp" alt="" width="36" height="36">
+        <span>GAMEWISE</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="contenido" class="legal">
+    <div class="wrap legal__wrap">
+{{draft_notice}}
+{{content}}
+      <p class="legal__other"><a href="{{other_href}}">{{other_label}}</a> · <a href="/es/">Volver al inicio</a></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__bottom">
+        <p>© 2026 GAMEWISE · Un producto de VIEREK · Salta, Argentina</p>
+        <p>GAMEWISE no está afiliado ni respaldado por Valve Corporation. Counter-Strike y Steam son marcas de Valve Corporation.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
