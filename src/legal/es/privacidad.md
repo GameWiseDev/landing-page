@@ -76,7 +76,7 @@ El titular de los datos personales tiene la facultad de ejercer el derecho de ac
 
 ## 9. Menores de edad
 
-GAMEWISE es para personas de [EDAD MÍNIMA: 13] años o más. Si tenés menos de 18 años, necesitás la autorización de tu madre, padre o representante legal para usarlo. Si nos enteramos de que tenemos datos de alguien menor de [EDAD MÍNIMA: 13] años, los borramos. Si sos madre, padre o representante y creés que tu hijo o hija nos dio datos, escribinos a jpalacios@vierek.com.ar.
+GAMEWISE es para personas de 13 años o más. Si tenés menos de 18 años, necesitás la autorización de tu madre, padre o representante legal para usarlo. Si nos enteramos de que tenemos datos de alguien menor de 13 años, los borramos. Si sos madre, padre o representante y creés que tu hijo o hija nos dio datos, escribinos a jpalacios@vierek.com.ar.
 
 ## 10. Seguridad
 

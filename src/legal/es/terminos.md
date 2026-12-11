@@ -20,7 +20,7 @@ GAMEWISE no está afiliado ni respaldado por Valve Corporation. Counter-Strike y
 
 ## 4. Tu cuenta
 
-- Tenés que tener [EDAD MÍNIMA: 13] años o más. Si tenés menos de 18, necesitás la autorización de tu madre, padre o representante legal.
+- Tenés que tener 13 años o más. Si tenés menos de 18, necesitás la autorización de tu madre, padre o representante legal.
 - Ingresás con tu cuenta de Steam, de Google o con tu email. Sos responsable de cuidar el acceso a esas cuentas.
 - Una cuenta por persona. Los códigos de invitación de la beta son personales y no se pueden vender.
 - Lo que nos des tiene que ser tuyo y verdadero.
