@@ -6,7 +6,7 @@ En esta política te contamos qué datos tuyos tratamos cuando visitás el sitio
 
 ## 1. Quiénes somos
 
-GAMEWISE es un producto de [RAZÓN SOCIAL: VIEREK S.A.S.], CUIT [CUIT], con domicilio en Ledesma, Jujuy, Argentina. Somos los responsables de tus datos. Para cualquier consulta sobre tus datos podés escribirnos a jpalacios@vierek.com.
+GAMEWISE es un producto de [RAZÓN SOCIAL: VIEREK S.A.S.], CUIT [CUIT], con domicilio en Ledesma, Jujuy, Argentina. Somos los responsables de tus datos. Para cualquier consulta sobre tus datos podés escribirnos a jpalacios@vierek.com.ar.
 
 ## 2. Qué datos tratamos
 
@@ -70,13 +70,13 @@ Varios de estos proveedores guardan o procesan datos fuera de Argentina, princip
 
 ## 8. Tus derechos
 
-Podés pedirnos acceder a tus datos, corregirlos, actualizarlos o borrarlos, y retirar tu consentimiento. Escribinos a jpalacios@vierek.com desde el email o la cuenta asociada para que podamos confirmar que sos vos. Respondemos los pedidos de acceso dentro de los 10 días corridos y los de corrección o borrado dentro de los 5 días hábiles.
+Podés pedirnos acceder a tus datos, corregirlos, actualizarlos o borrarlos, y retirar tu consentimiento. Escribinos a jpalacios@vierek.com.ar desde el email o la cuenta asociada para que podamos confirmar que sos vos. Respondemos los pedidos de acceso dentro de los 10 días corridos y los de corrección o borrado dentro de los 5 días hábiles.
 
 El titular de los datos personales tiene la facultad de ejercer el derecho de acceso a los mismos en forma gratuita a intervalos no inferiores a seis meses, salvo que se acredite un interés legítimo al efecto conforme lo establecido en el artículo 14, inciso 3 de la Ley Nº 25.326. La AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, en su carácter de Órgano de Control de la Ley Nº 25.326, tiene la atribución de atender las denuncias y reclamos que interpongan quienes resulten afectados en sus derechos por incumplimiento de las normas vigentes en materia de protección de datos personales.
 
 ## 9. Menores de edad
 
-GAMEWISE es para personas de [EDAD MÍNIMA: 13] años o más. Si tenés menos de 18 años, necesitás la autorización de tu madre, padre o representante legal para usarlo. Si nos enteramos de que tenemos datos de alguien menor de [EDAD MÍNIMA: 13] años, los borramos. Si sos madre, padre o representante y creés que tu hijo o hija nos dio datos, escribinos a jpalacios@vierek.com.
+GAMEWISE es para personas de [EDAD MÍNIMA: 13] años o más. Si tenés menos de 18 años, necesitás la autorización de tu madre, padre o representante legal para usarlo. Si nos enteramos de que tenemos datos de alguien menor de [EDAD MÍNIMA: 13] años, los borramos. Si sos madre, padre o representante y creés que tu hijo o hija nos dio datos, escribinos a jpalacios@vierek.com.ar.
 
 ## 10. Seguridad
 

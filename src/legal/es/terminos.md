@@ -4,7 +4,7 @@
 
 ## 1. Quiénes somos y aceptación
 
-GAMEWISE es un producto de [RAZÓN SOCIAL: VIEREK S.A.S.], CUIT [CUIT], con domicilio en Ledesma, Jujuy, Argentina. Contacto: jpalacios@vierek.com.
+GAMEWISE es un producto de [RAZÓN SOCIAL: VIEREK S.A.S.], CUIT [CUIT], con domicilio en Ledesma, Jujuy, Argentina. Contacto: jpalacios@vierek.com.ar.
 
 Estos términos rigen el uso del sitio y de la app de GAMEWISE. Al crear una cuenta o usar el servicio, aceptás estos términos y nuestra Política de privacidad. Si no estás de acuerdo, no uses GAMEWISE.
 
@@ -53,7 +53,7 @@ Damos el servicio tal como está y hacemos lo posible para que funcione bien, pe
 
 ## 10. Baja y suspensión
 
-Podés dejar de usar GAMEWISE y pedir que borremos tu cuenta cuando quieras, escribiendo a jpalacios@vierek.com. Podemos suspender o cerrar una cuenta que no cumpla estos términos; salvo en casos graves o urgentes, te avisamos antes.
+Podés dejar de usar GAMEWISE y pedir que borremos tu cuenta cuando quieras, escribiendo a jpalacios@vierek.com.ar. Podemos suspender o cerrar una cuenta que no cumpla estos términos; salvo en casos graves o urgentes, te avisamos antes.
 
 ## 11. Cambios en estos términos
 
@@ -61,4 +61,4 @@ Si cambiamos estos términos, publicamos la nueva versión con su fecha y, si el
 
 ## 12. Ley aplicable y reclamos
 
-Estos términos se rigen por las leyes de la República Argentina. Si tenés un problema, escribinos primero a jpalacios@vierek.com y tratamos de resolverlo. Como consumidor, podés reclamar ante los tribunales de tu domicilio y ante las autoridades de defensa del consumidor.
+Estos términos se rigen por las leyes de la República Argentina. Si tenés un problema, escribinos primero a jpalacios@vierek.com.ar y tratamos de resolverlo. Como consumidor, podés reclamar ante los tribunales de tu domicilio y ante las autoridades de defensa del consumidor.
